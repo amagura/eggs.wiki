@@ -1,21 +1,6 @@
-# Inline functions
-Use the `INLINE` macro, please, when defining an `inline` function.  This allows the `extra/test.c` file to include the `trunk/<MAIN>.c` file without loosing any inline functions.
-
-__OK:__
-```c
-INLINE int
-foobar(void)
-```
-
-__NOT OK:__
-```c
-inline int
-foobar(void)
-```
-
 # Style
 In general, try to follow the style used in the [Linux kernel](https://www.kernel.org/doc/Documentation/CodingStyle).  
-All and _only_ deviations should be listed below.
+All deviations, and _only_ deviations, should be listed below.
 
 ## Whitespace
 No extra whitespace between the last character and EOL
@@ -40,6 +25,7 @@ No `_t` suffix on struct names please: Names that end with ‘_t’ are reserved
 
 ## Functions
 
+### Return type
 A function's return type belongs on it's own line:
 
 __OK:__
@@ -53,4 +39,19 @@ __NOT OK:__
 ```c
 int main(void)
 /*...*/
+```
+
+### Inline
+Use the `INLINE` macro, please, when defining an `inline` function.  This allows the `extra/test.c` file to include the `trunk/<MAIN>.c` file without loosing any inline functions.
+
+__OK:__
+```c
+INLINE int
+foobar(void)
+```
+
+__NOT OK:__
+```c
+inline int
+foobar(void)
 ```
