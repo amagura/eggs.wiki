@@ -1,4 +1,17 @@
+# Inline functions
+Use the `INLINE` macro, please, when defining an `inline` function.  This allows the `extra/test.c` file to include the `trunk/<MAIN>.c` file without loosing the inline functions.
 
+__OK:__
+```c
+INLINE int
+foobar(void)
+```
+
+__NOT OK:__
+```c
+inline int
+foobar(void)
+```
 
 # Style
 In general, try to follow the style used in the [Linux kernel](https://www.kernel.org/doc/Documentation/CodingStyle).  
