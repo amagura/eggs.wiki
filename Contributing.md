@@ -17,7 +17,7 @@
 
 # Style
 In general, try to follow the style used in the [Linux kernel](https://www.kernel.org/doc/Documentation/CodingStyle).  
-All deviations/clarifications, and _only_ deviations/clarifications, should be listed below.
+All deviations should be listed below.
 
 ## Whitespace
 No extra whitespace between the last character and EOL
