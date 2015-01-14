@@ -2,7 +2,7 @@
 
 # Style
 In general, try to follow the style used in the [Linux kernel](https://www.kernel.org/doc/Documentation/CodingStyle).  
-All deviations should be listed below.
+All and _only_ deviations should be listed below.
 
 ## Whitespace
 No extra whitespace between the last character and EOL
@@ -23,35 +23,7 @@ __NOT OK:__
 use 2 spaces instead of literal tabs
 
 ## Structs
-No `_t` suffix on struct names please: Names that end with ‘_t’ are reserved for additional type names<sup>a</sup>, instead append `_def` as necessary. No `typedef`s.
-
-__OK:__
-```c
-struct foo {
-  int bar;
-};
-```
-
-__OK:__
-```c
-struct foo_def {
-  int bar;
-} foo;
-```
-
-__NOT OK:__
-```c
-struct foo_t {
-  int bar;
-};
-```
-
-__NOT OK:__
-```c
-struct foo_def {
-  int bar;
-} foobar; // foobar does not clash with `foo`; no `_def` is necessary
-```
+No `_t` suffix on struct names please: Names that end with ‘_t’ are reserved for additional type names<sup>[a](http://www.gnu.org/software/libc/manual/html_node/Reserved-Names.html)</sup>.
 
 ## Functions
 
