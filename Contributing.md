@@ -1,5 +1,5 @@
 # Inline functions
-Use the `INLINE` macro, please, when defining an `inline` function.  This allows the `extra/test.c` file to include the `trunk/<MAIN>.c` file without loosing the inline functions.
+Use the `INLINE` macro, please, when defining an `inline` function.  This allows the `extra/test.c` file to include the `trunk/<MAIN>.c` file without loosing any inline functions.
 
 __OK:__
 ```c
