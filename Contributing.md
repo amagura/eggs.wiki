@@ -12,6 +12,9 @@
 1. libbsd
  * Arch Linux: `pacman -S libbsd --needed`
 
+# Things To Read
+1. [Chicken Scheme Egg Tutorial](http://wiki.call-cc.org/eggs%20tutorial#managing-and-hosting-eggs)
+
 # Style
 In general, try to follow the style used in the [Linux kernel](https://www.kernel.org/doc/Documentation/CodingStyle).  
 All deviations/clarifications, and _only_ deviations/clarifications, should be listed below.
