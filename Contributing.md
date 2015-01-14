@@ -1,3 +1,17 @@
+# Things To Install
+
+## Must Haves
+1. [Chicken Scheme](http://www.call-cc.org/)
+ * Arch Linux: `pacman -S chicken --needed`
+2. install (GNU) Make / C compiler
+ * Arch Linux: `pacman -S base-devel --needed`
+3. install [bats](https://github.com/sstephenson/bats)
+ * Arch Linux: available in AUR: `bats-git`
+
+## Optional
+1. libbsd
+ * Arch Linux: `pacman -S libbsd --needed`
+
 # Style
 In general, try to follow the style used in the [Linux kernel](https://www.kernel.org/doc/Documentation/CodingStyle).  
 All deviations/clarifications, and _only_ deviations/clarifications, should be listed below.
